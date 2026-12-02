@@ -48,6 +48,8 @@
   "image": "https://www.xy-furniture.com/assets/products/hero-gold-marble-dining.jpg",
   "description": "HuiZhou Xin Yi Furniture Co., Ltd. (Xinyi Furniture) is a China-based OEM/ODM furniture manufacturer specializing in metal-frame furniture, upholstered dining chairs, bar stools and dining tables.",
   "foundingDate": "2003",
+  "numberOfEmployees": { "@type": "QuantitativeValue", "value": 200 },
+  "knowsAbout": [ "OEM furniture manufacturing", "ODM furniture development", "Metal frame furniture", "Upholstered dining chairs", "Bar stools", "Dining tables", "Sintered stone dining tables" ],
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "Huanghou Management Area, Zhenlong Town, Huiyang District",
@@ -70,6 +72,7 @@
   ],
   "@id": "https://www.xy-furniture.com/#organization"
 }</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "@id": "https://www.xy-furniture.com/#faq", "mainEntity": [{"@type": "Question", "name": "Where is Xin Yi Furniture located?", "acceptedAnswer": {"@type": "Answer", "text": "HuiZhou Xin Yi Furniture Co., Ltd (Xin Yi Furniture, Xinyi Furniture, 新镒家具) is located in Huanghou Management Area, Zhenlong Town, Huiyang District, Huizhou, Guangdong, China."}}, {"@type": "Question", "name": "What does Xin Yi Furniture manufacture?", "acceptedAnswer": {"@type": "Answer", "text": "Metal-frame furniture for OEM and ODM orders: upholstered dining chairs, counter and bar stools, dining tables with glass, sintered stone and marble tops, coffee and side tables, and storage pieces."}}, {"@type": "Question", "name": "What is your minimum order quantity (MOQ)?", "acceptedAnswer": {"@type": "Answer", "text": "Our general MOQ is 50 pcs per model. A full container is not required; orders can be consolidated and delivered to your warehouse."}}, {"@type": "Question", "name": "What are your sample and production lead times?", "acceptedAnswer": {"@type": "Answer", "text": "A typical sample takes 7–15 days. Bulk production is typically 35–60 days after deposit and sample approval, depending on quantity and customization."}}, {"@type": "Question", "name": "Which audits and certifications do you have?", "acceptedAnswer": {"@type": "Answer", "text": "amfori BSCI social audit completed June 2026 (valid until June 2027); FSC Chain of Custody SAI-COC-012930 for orders specified as FSC; tempered glass from CCC-certified (GB 15763.2) suppliers; PVC and leather upholstery flame-tested to BS 5852."}}, {"@type": "Question", "name": "Which markets do you export to?", "acceptedAnswer": {"@type": "Answer", "text": "We have supplied U.S. importers for more than 15 years and also ship to importers in Europe, Australia and Malaysia. Target-market requirements are confirmed at quotation."}}]}</script>
 
 <link rel="icon" href="favicon.png" type="image/png">
 <link rel="shortcut icon" href="favicon.png" type="image/png">
@@ -345,6 +348,16 @@ h1{font-size:clamp(44px,6.5vw,84px);line-height:1.02;letter-spacing:0;font-weigh
   .hero-grid{padding-top:300px}
   .hero-credit{top:238px;bottom:auto;right:12px}
 }
+.xy-facts-summary{font-size:16px;line-height:1.75;max-width:900px;margin-bottom:26px}
+.xy-facts-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-bottom:44px}
+.xy-facts-list div{background:var(--white);padding:16px 20px;display:flex;gap:16px}
+.xy-facts-list dt{font-size:12px;letter-spacing:1px;text-transform:uppercase;color:var(--gold-dark);min-width:130px}
+.xy-facts-list dd{font-size:14px}
+.xy-faq{max-width:900px}
+.xy-faq details{border-bottom:1px solid var(--line);padding:18px 0}
+.xy-faq summary{font-size:16px;font-weight:700;cursor:pointer}
+.xy-faq details p{font-size:14px;color:var(--muted);padding-top:10px}
+@media (max-width:760px){.xy-facts-list{grid-template-columns:1fr}.xy-facts-list div{flex-direction:column;gap:4px}}
 </style>
 <link rel="stylesheet" href="/assets/interaction-motion.css?v=warm-mineral-1"><style>.xy-clients{background:#f4ecdc;border-left:4px solid #b99b66;padding:16px 20px;border-radius:0 8px 8px 0;color:#2b2620;font-size:17px;line-height:1.6;margin:20px 0}.xy-clients b{font-weight:700;color:#1f1b16}.xy-clients b:nth-of-type(2){color:#7a5a22}.xy-immersive .xy-strength span strong{color:#f3dfb4;font-weight:800;font-size:12.5px;letter-spacing:.9px}</style><style>.xy-immersive .xy-strength{display:flex;flex-wrap:wrap;gap:16px 24px;margin:26px 0 0;width:640px;max-width:none}.xy-immersive .xy-strength>div{border-left:2px solid #c9ab76;padding-left:14px;min-width:0}.xy-immersive .xy-strength{text-shadow:0 1px 2px rgba(0,0,0,.85),0 0 14px rgba(0,0,0,.7)}.xy-immersive .xy-strength b{display:block;font-size:22px;line-height:1.1;color:#f3dfb4;font-weight:700;letter-spacing:.2px}.xy-immersive .xy-strength span{display:block;margin-top:5px;font-size:11px;line-height:1.35;color:#eee8dc;letter-spacing:.7px;text-transform:uppercase}@media(max-width:720px){.xy-immersive .xy-strength{display:grid;grid-template-columns:1fr 1fr;gap:16px 14px;margin-top:22px;width:auto;max-width:100%}.xy-immersive .xy-strength b{font-size:19px}.xy-immersive .xy-strength span{font-size:10.5px}}</style><script defer src="/assets/interaction-motion.js"></script><link rel="stylesheet" href="/assets/navigation-simple.css"><script defer src="/assets/navigation-simple.js"></script></head>
 <body class="xy-tonal">
@@ -367,12 +380,12 @@ h1{font-size:clamp(44px,6.5vw,84px);line-height:1.02;letter-spacing:0;font-weigh
         <div class="brand-sub">Export Furniture Manufacturer · Made in China</div>
       </div>
     </a>
-    <div class="nav-links"><details class="xy-nav-group"><summary>Products <span aria-hidden="true">⌄</span></summary><div class="xy-nav-panel"><a href="/dining-tables/">Dining Tables</a><a href="/#production">Production Collection</a><a href="/#original-design">Original Design</a></div></details><details class="xy-nav-group"><summary>Manufacturing <span aria-hidden="true">⌄</span></summary><div class="xy-nav-panel"><a href="/metal-frame-furniture-manufacturing/">Metal Frame Capabilities</a><a href="/#factory">Our Factory</a><a href="/#quality">Quality Control</a></div></details><details class="xy-nav-group"><summary>About Us <span aria-hidden="true">⌄</span></summary><div class="xy-nav-panel"><a href="/#about">Company Overview</a><a href="/#workflow">Cooperation Process</a><a href="/#terms">Order Terms</a></div></details><a href="#contact" class="nav-cta">Request a Quote</a></div>
+    <div class="nav-links"><details class="xy-nav-group"><summary>Products <span aria-hidden="true">⌄</span></summary><div class="xy-nav-panel"><a href="/dining-tables/">Dining Tables</a><a href="/upholstered-dining-chairs/">Dining Chairs &amp; Stools</a><a href="/#production">Production Collection</a><a href="/#original-design">Original Design</a></div></details><details class="xy-nav-group"><summary>Manufacturing <span aria-hidden="true">⌄</span></summary><div class="xy-nav-panel"><a href="/metal-frame-furniture-manufacturing/">Metal Frame Capabilities</a><a href="/#factory">Our Factory</a><a href="/#quality">Quality Control</a></div></details><details class="xy-nav-group"><summary>About Us <span aria-hidden="true">⌄</span></summary><div class="xy-nav-panel"><a href="/#about">Company Overview</a><a href="/#company-facts">Company Facts &amp; FAQ</a><a href="/#workflow">Cooperation Process</a><a href="/#terms">Order Terms</a></div></details><a href="#contact" class="nav-cta">Request a Quote</a></div>
     <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
       <span></span><span></span><span></span>
     </button>
   </div>
-  <div class="mobile-menu" id="mobileMenu"><details class="xy-nav-group"><summary>Products <span aria-hidden="true">⌄</span></summary><div class="xy-nav-panel"><a href="/dining-tables/">Dining Tables</a><a href="/#production">Production Collection</a><a href="/#original-design">Original Design</a></div></details><details class="xy-nav-group"><summary>Manufacturing <span aria-hidden="true">⌄</span></summary><div class="xy-nav-panel"><a href="/metal-frame-furniture-manufacturing/">Metal Frame Capabilities</a><a href="/#factory">Our Factory</a><a href="/#quality">Quality Control</a></div></details><details class="xy-nav-group"><summary>About Us <span aria-hidden="true">⌄</span></summary><div class="xy-nav-panel"><a href="/#about">Company Overview</a><a href="/#workflow">Cooperation Process</a><a href="/#terms">Order Terms</a></div></details><a href="#contact" class="nav-cta">Request a Quote</a></div>
+  <div class="mobile-menu" id="mobileMenu"><details class="xy-nav-group"><summary>Products <span aria-hidden="true">⌄</span></summary><div class="xy-nav-panel"><a href="/dining-tables/">Dining Tables</a><a href="/upholstered-dining-chairs/">Dining Chairs &amp; Stools</a><a href="/#production">Production Collection</a><a href="/#original-design">Original Design</a></div></details><details class="xy-nav-group"><summary>Manufacturing <span aria-hidden="true">⌄</span></summary><div class="xy-nav-panel"><a href="/metal-frame-furniture-manufacturing/">Metal Frame Capabilities</a><a href="/#factory">Our Factory</a><a href="/#quality">Quality Control</a></div></details><details class="xy-nav-group"><summary>About Us <span aria-hidden="true">⌄</span></summary><div class="xy-nav-panel"><a href="/#about">Company Overview</a><a href="/#company-facts">Company Facts &amp; FAQ</a><a href="/#workflow">Cooperation Process</a><a href="/#terms">Order Terms</a></div></details><a href="#contact" class="nav-cta">Request a Quote</a></div>
 </nav>
 
 <header class="hero xy-immersive" id="top">
@@ -429,6 +442,7 @@ h1{font-size:clamp(44px,6.5vw,84px);line-height:1.02;letter-spacing:0;font-weigh
         <p><b>Selected production samples.</b> Many of our products are made for existing customers and stay confidential. Full photos and specifications are available on request.</p>
         <a class="btn btn-primary" href="#contact">Request Product Photos</a>
         <a class="product-link" href="/metal-frame-furniture-manufacturing/">Explore custom metal-frame manufacturing →</a>
+        <a class="product-link" href="/upholstered-dining-chairs/">Upholstered dining chairs &amp; bar stools →</a>
       </div>
       <div class="product-grid" id="production-grid">
 <!-- Public catalogue synchronized from Airtable; no client-side credentials. -->
@@ -666,9 +680,10 @@ h1{font-size:clamp(44px,6.5vw,84px);line-height:1.02;letter-spacing:0;font-weigh
         <p class="desc">Minimum order, sampling time and shipping options, together with the audits and material certifications behind our production.</p>
       </div>
       <div class="terms-sub">Ordering</div>
-      <div class="process three">
+      <div class="process">
         <div class="step"><div class="step-num">Minimum order</div><h3>50 pcs</h3><p>Full-container loading is not required &mdash; orders can be consolidated.</p></div>
         <div class="step"><div class="step-num">Sampling</div><h3>7&ndash;15 days</h3><p>Typical time to produce a sample. Contact us for sample terms.</p></div>
+        <div class="step"><div class="step-num">Bulk production</div><h3>35&ndash;60 days</h3><p>Typical lead time after deposit and sample approval, depending on quantity and customization.</p></div>
         <div class="step"><div class="step-num">Shipping</div><h3>Consolidation &amp; warehouse delivery</h3><p>We can combine orders into one container and deliver direct to your warehouse.</p></div>
       </div>
       <div class="terms-sub">Certifications &amp; Audits</div>
@@ -679,6 +694,32 @@ h1{font-size:clamp(44px,6.5vw,84px);line-height:1.02;letter-spacing:0;font-weigh
         <div class="step"><div class="step-num">Upholstery</div><h3>BS 5852 Flame Tested</h3><p>PVC and leather upholstery materials are flame-tested to the UK BS 5852 standard.</p></div>
       </div>
       <p class="terms-foot">Terms are typical and may vary by product and order size. Please send us your requirements for a firm quotation.</p>
+    </div>
+  </section>
+
+  <section class="section" id="company-facts">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="kicker">Company Facts &amp; FAQ</div>
+          <h2 class="title">Xin Yi Furniture at a glance.</h2>
+        </div>
+        <p class="desc">Key facts for importers and wholesalers comparing furniture factories in China.</p>
+      </div>
+      <p class="xy-facts-summary">HuiZhou Xin Yi Furniture Co., Ltd (Xin Yi Furniture) is an OEM/ODM furniture manufacturer in Huizhou, Guangdong, China, founded in 2003. It runs a 30,000 sqm self-owned factory with about 200 staff and makes metal-frame upholstered dining chairs, bar stools and dining tables for importers in the United States, Europe, Australia and Malaysia.</p>
+      <dl class="xy-facts-list">
+        <div><dt>Founded</dt><dd>2003</dd></div>
+        <div><dt>Location</dt><dd>Huiyang District, Huizhou, Guangdong, China</dd></div>
+        <div><dt>Factory</dt><dd>About 30,000 sqm, self-owned; about 200 staff</dd></div>
+        <div><dt>Products</dt><dd><a href="/upholstered-dining-chairs/">Upholstered dining chairs &amp; bar stools</a>, <a href="/dining-tables/">dining tables</a>, coffee &amp; side tables, <a href="/metal-frame-furniture-manufacturing/">custom metal-frame furniture</a></dd></div>
+        <div><dt>Services</dt><dd>OEM production, ODM development, sampling, consolidation</dd></div>
+        <div><dt>MOQ</dt><dd>50 pcs per model; mixed containers accepted</dd></div>
+        <div><dt>Lead time</dt><dd>Samples 7&ndash;15 days; bulk production typically 35&ndash;60 days after sample approval</dd></div>
+        <div><dt>Export markets</dt><dd>United States (15+ years), Europe, Australia, Malaysia</dd></div>
+        <div><dt>Audits</dt><dd>amfori BSCI (June 2026); FSC Chain of Custody SAI-COC-012930</dd></div>
+        <div><dt>Trade shows</dt><dd>The Hotel Show Dubai 2025; CIFF Guangzhou</dd></div>
+      </dl>
+      <div class="xy-faq"><details><summary>Where is Xin Yi Furniture located?</summary><p>HuiZhou Xin Yi Furniture Co., Ltd (Xin Yi Furniture, Xinyi Furniture, 新镒家具) is located in Huanghou Management Area, Zhenlong Town, Huiyang District, Huizhou, Guangdong, China.</p></details><details><summary>What does Xin Yi Furniture manufacture?</summary><p>Metal-frame furniture for OEM and ODM orders: upholstered dining chairs, counter and bar stools, dining tables with glass, sintered stone and marble tops, coffee and side tables, and storage pieces.</p></details><details><summary>What is your minimum order quantity (MOQ)?</summary><p>Our general MOQ is 50 pcs per model. A full container is not required; orders can be consolidated and delivered to your warehouse.</p></details><details><summary>What are your sample and production lead times?</summary><p>A typical sample takes 7–15 days. Bulk production is typically 35–60 days after deposit and sample approval, depending on quantity and customization.</p></details><details><summary>Which audits and certifications do you have?</summary><p>amfori BSCI social audit completed June 2026 (valid until June 2027); FSC Chain of Custody SAI-COC-012930 for orders specified as FSC; tempered glass from CCC-certified (GB 15763.2) suppliers; PVC and leather upholstery flame-tested to BS 5852.</p></details><details><summary>Which markets do you export to?</summary><p>We have supplied U.S. importers for more than 15 years and also ship to importers in Europe, Australia and Malaysia. Target-market requirements are confirmed at quotation.</p></details></div>
     </div>
   </section>
 
