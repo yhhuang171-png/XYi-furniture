@@ -752,8 +752,9 @@ h1{font-size:clamp(44px,6.5vw,84px);line-height:1.02;letter-spacing:0;font-weigh
             <div class="field"><label for="name">Name</label><input id="name" name="name" type="text" placeholder="Your name" required></div>
             <div class="field"><label for="company">Company</label><input id="company" name="company" type="text" placeholder="Company name"></div>
           </div>
+          <p class="contact-either-hint" style="margin:0 0 6px;font-size:13px;color:#6b6358">Please provide at least one: WhatsApp / phone or email.</p>
           <div class="form-row">
-            <div class="field"><label for="phone">WhatsApp / WeChat / Phone</label><input id="phone" name="phone" type="tel" placeholder="+86" required></div>
+            <div class="field"><label for="phone">WhatsApp / WeChat / Phone</label><div style="display:flex;gap:8px"><select aria-label="Country code" data-phone-code style="flex:0 0 128px;width:128px;min-width:0;font-size:14px;padding-left:10px;padding-right:6px"><option value="+1" selected>+1 (US/CA)</option><option value="+44">+44 (UK)</option><option value="+49">+49 (DE)</option><option value="+33">+33 (FR)</option><option value="+39">+39 (IT)</option><option value="+34">+34 (ES)</option><option value="+31">+31 (NL)</option><option value="+61">+61 (AU)</option><option value="+60">+60 (MY)</option><option value="+971">+971 (AE)</option><option value="+852">+852 (HK)</option><option value="+86">+86 (CN)</option><option value="">Other</option></select><input id="phone" type="tel" data-phone-local placeholder="Phone number" style="flex:1;min-width:0"></div><input type="hidden" name="phone" value=""></div>
             <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" placeholder="name@example.com"></div>
           </div>
           <div class="field">
@@ -864,5 +865,6 @@ document.querySelectorAll('a[href^="https://wa.me/"], a[href^="mailto:"]').forEa
   });
 });
 </script>
+<script>(function(){document.querySelectorAll("form").forEach(function(f){var p=f.querySelector("input[data-phone-local]"),c=f.querySelector("select[data-phone-code]"),h=f.querySelector('input[type=hidden][name="phone"]'),e=f.querySelector('input[name="email"]');if(!p||!c||!h||!e)return;function u(){var n=p.value.trim();h.value=n?((c.value?c.value+" ":"")+n):"";p.setCustomValidity(n||e.value.trim()?"":"Please provide at least one: WhatsApp / phone or email.");}p.addEventListener("input",u);c.addEventListener("change",u);e.addEventListener("input",u);f.addEventListener("submit",u,true);f.addEventListener("reset",function(){setTimeout(u,0);});u();});})();</script>
 </body>
 </html>
